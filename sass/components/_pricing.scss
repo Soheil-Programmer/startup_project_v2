@@ -1,0 +1,71 @@
+@use '../base/variable' as vars;
+@use '../base/function' as funcs;
+@use '../base/mixins' as mixins;
+@use 'sass:color';
+
+
+#pricing {
+  padding: vars.$section-padding-vertical 16px;
+  text-align: center;
+  background: funcs.theme-color('color-container');
+  color: funcs.theme-color('color-text-light');
+
+  .pricing-card {
+    background: funcs.theme-color('color-primary');
+    color: funcs.theme-color('color-text-light');
+    border: none;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    @include mixins.transition();
+    font-size: funcs.font-size(para);
+    
+    
+
+    .pricing-title{
+                font-size: funcs.font-size(pricing-title);
+
+    }
+    .price{
+          font-size: funcs.font-size(pricing);
+
+    }
+    &:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    }
+
+    .a-cta {
+      background: funcs.theme-color('color-primary');
+      color: funcs.theme-color('color-text-light');
+      width: 100%;
+      font-size: funcs.font-size(para);
+      @include mixins.transition();
+
+      &:hover {
+        border: none;
+        background: color.scale(funcs.theme-color('color-hover-pricing'), $lightness: -10%);
+        color: funcs.theme-color('color-primary');
+      }
+    }
+  }
+
+
+  .pricing-featured {
+    margin-top: -15px;
+    margin-bottom: -15px;
+    transform: scale(1.02);
+    background-color: funcs.theme-color('color-pro-card');
+  }
+
+
+  h3 {
+    font-size: funcs.font-size(h3);
+    margin-bottom: 8px;
+    line-height: 43px;
+    padding-top: 45px;
+  }
+
+  p.lead {
+    font-size: funcs.font-size(para-about);
+    color: funcs.theme-color('color-text-light');
+  }
+}

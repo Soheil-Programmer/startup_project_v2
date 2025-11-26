@@ -1,0 +1,52 @@
+$theme: light !default;
+$font-family-base: 'Raleway', sans-serif !default;
+
+$font-sizes: (
+  h1: 64px,
+  h2: 36px,
+  h3: 24px,
+  h4: 20px,
+  para: 15px,
+  para-about:18px,
+  view-our-works: 15px,
+  original: 15px,
+  fa-subtitle: 18px,
+  numbers: 36px,
+  fa-about: 18px,
+  icon-about-size:64px,
+  contact-i-size:36px,
+  pricing:30px,
+  pricing-title:24px,
+  fa-footer: 24px) !default;
+
+$light-theme: (
+  color-bg: #ffffff,
+  color-section-light: #f1f1f1,
+  color-text: #222222,
+  color-text-grey: #666666,
+  color-primary: #000000,
+  color-accent: #f44336,
+  color-card: #ffffff,
+  color-border: #e0e0e0,
+  color-container:#616161,
+  color-pro-card:#F44336,
+  color-hover-pricing:#CCCCCC,
+  color-pricing-action: #dddddd) !default;
+
+// $dark-theme: (
+//   color-bg: #0b0b0b,
+//   color-section-grey: #111111,
+//   color-text: #f3f3f3,
+//   color-text-light: #cfcfcf,
+//   color-primary: #ffffff,
+//   color-accent: #f44336,
+//   color-card: #101010,
+//   color-border: #222222,
+//   color-pricing-action: #2b2b2b) !default;
+
+$icon-size-lg: map-get($font-sizes, fa-about) !default;
+$icon-size-footer: map-get($font-sizes, fa-footer) !default;
+
+
+$section-padding-vertical: 128px !default;
+$hero-padding: 48px !default;

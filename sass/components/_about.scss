@@ -1,0 +1,47 @@
+@use '../base/variable' as vars;
+@use '../base/function' as funcs;
+
+#about {
+  padding: vars.$section-padding-vertical 16px;
+  text-align: center;
+  background: funcs.theme-color('color-bg');
+
+  h3 {
+    font-size: funcs.font-size(h3);
+    margin-bottom: 8px;
+    line-height: 43px;
+    padding-top: 90px;
+  }
+
+  p.lead {
+    font-size: funcs.font-size(para-about);
+    color: funcs.theme-color('color-text-light');
+  }
+
+  .icon-about {
+    font-size: funcs.font-size(icon-about-size);
+    color: funcs.theme-color('color-primary');
+    margin-bottom: 16px;
+
+  }
+
+  .row {
+    margin-top: 64px;
+
+    .col-3 {
+
+      p {
+        font-size: funcs.font-size(para);
+        color: funcs.theme-color('color-text');
+      }
+
+      .small {
+        color: funcs.theme-color('color-text-light');
+      }
+    }
+  }
+
+  @media (max-width: 700px) {
+    padding: 64px 12px;
+  }
+}

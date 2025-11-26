@@ -1,0 +1,81 @@
+@use '../base/variable' as vars;
+@use '../base/function' as funcs;
+@use '../base/mixins' as mixins;
+
+header.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-position: center;
+  background-size: cover;
+  background-image: url('../images/mac.jpg');
+
+  .container {
+    max-width: 1140px;
+    left: 40px;
+  }
+
+  h1 {
+    font-size: funcs.font-size(h1);
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: #fff;
+    line-height: 1.05;
+  }
+
+  #para {
+    font-size: funcs.font-size(para-about);
+    color: rgba(255, 255, 255, 0.95);
+  }
+
+.btn,
+.a-cta {
+  @include mixins.transition();
+  border-radius: 0;
+  background: rgba(255, 255, 255, 0.55);
+  border: none;
+  color: #000;  
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+
+  padding: 12px 26px;
+  font-weight: 500;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.75);
+    border-color: rgba(255, 255, 255, 0.95);
+    color: #000;
+  }
+}
+
+
+  .social-bottom {
+    position: absolute;
+    left: 54px;
+    bottom: 20px;
+    color: rgba(255, 255, 255, 0.9);
+
+    i {
+      margin-right: 5px;
+      font-size: vars.$icon-size-lg;
+      opacity: 0.9;
+    }
+  }
+
+  @media (max-width: 700px) {
+    h1 {
+      font-size: 1.8rem;
+    }
+
+    #para {
+      font-size: 1rem;
+      margin-top: 1rem;
+    }
+
+    .btn {
+      width: 80%;
+    }
+  }
+}

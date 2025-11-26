@@ -1,0 +1,40 @@
+@use '../base/variable' as vars;
+@use '../base/function' as funcs;
+
+#contact {
+  padding: vars.$section-padding-vertical 16px;
+  background: funcs.theme-color('color-section-grey');
+
+  h3 {
+    font-size: funcs.font-size(h3);
+    margin-bottom: 8px;
+    line-height: 43px;
+    padding-top: 25px;
+  }
+
+  p.lead {
+    font-size: funcs.font-size(para-about);
+    color: funcs.theme-color('color-text-light');
+  }
+
+  .p-contact {
+    font-size: funcs.font-size(para);
+  }
+
+  .form-control {
+    padding: 12px;
+    font-size: funcs.font-size(original);
+  }
+
+  img.grayscale {
+    filter: grayscale(0.6);
+    border-radius: 6px;
+    margin-top: 24px;
+  }
+
+  .contact-i {
+    font-size: funcs.font-size(contact-i-size);
+
+  }
+
+}

@@ -1,0 +1,12 @@
+@use 'base/variable';
+@use 'base/function';
+@use 'base/mixins';
+@use 'base/base';
+
+@use 'components/header';
+@use 'components/about';
+@use 'components/team';
+@use 'components/work';
+@use 'components/pricing';
+@use 'components/contact';
+@use 'components/footer';

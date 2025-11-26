@@ -1,0 +1,27 @@
+@use 'sass:map';
+@use 'sass:color';
+@use 'variable' as vars;
+
+@function theme-color($key) {
+  @if vars.$theme ==light {
+    @return map.get(vars.$light-theme, $key);
+  }
+
+  // @else {
+  //   @return map.get(vars.$dark-theme, $key);
+  // }
+}
+
+@function font-size($key) {
+  @return map.get(vars.$font-sizes, $key);
+}
+
+@function color-shade($color, $percentage) {
+  @if vars.$theme ==light {
+    @return color.scale($color, $lightness: -($percentage));
+  }
+
+  // @else {
+  //   @return color.scale($color, $lightness: $percentage);
+  // }
+}

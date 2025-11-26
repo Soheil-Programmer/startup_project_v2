@@ -1,0 +1,33 @@
+@use '../base/variable' as vars;
+@use '../base/function' as funcs;
+@use '../base/mixins' as mixins;
+
+
+h3.know-design {
+    font-size: funcs.font-size(h3) !important;
+    margin-bottom: 8px;
+    line-height: 43px;
+    padding-top: 90px;
+    color: funcs.theme-color('color-text-dark');
+
+}
+
+p.lead-know-design {
+    font-size: funcs.font-size(para) !important;
+    color: funcs.theme-color('color-text-light');
+}
+
+
+    .a-cta {
+      background: funcs.theme-color('color-primary');
+      color: funcs.theme-color('color-text-light');
+      width: 100%;
+      font-size: funcs.font-size(para) !important;
+      @include mixins.transition();
+
+      &:hover {
+        border: none;
+        background: color.scale(funcs.theme-color('color-hover-pricing'), $lightness: -10%);
+        color: funcs.theme-color('color-primary');
+      }
+    }

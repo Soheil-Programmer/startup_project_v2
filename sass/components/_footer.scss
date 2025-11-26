@@ -1,0 +1,32 @@
+@use '../base/variable' as vars;
+@use '../base/function' as funcs;
+@use '../base/mixins' as mixins;
+@use 'sass:color';
+
+footer {
+  background: funcs.theme-color('color-primary');
+  color: funcs.theme-color('color-text-light');
+  padding: 40px 0;
+  text-align: center;
+
+  .a-cta {
+    background: funcs.theme-color('color-primary');
+    color: funcs.theme-color('color-text-light');
+    border-radius: 0;
+    @include mixins.transition();
+
+    &:hover {
+      background: color.scale(funcs.theme-color('color-primary'), $lightness: -8%);
+    }
+  }
+
+
+    i {
+      font-size: vars.$icon-size-lg;
+
+    }
+
+  
+}
+
+

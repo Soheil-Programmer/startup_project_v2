@@ -1,0 +1,59 @@
+@use 'variable' as vars;
+@use 'function' as funcs;
+
+:root {
+  --font-family: #{vars.$font-family-base};
+  --color-bg: #{funcs.theme-color('color-bg')};
+  --color-section-grey: #{funcs.theme-color('color-section-grey')};
+  --color-text: #{funcs.theme-color('color-text')};
+  --color-text-light: #{funcs.theme-color('color-text-light')};
+  --color-primary: #{funcs.theme-color('color-primary')};
+  --color-accent: #{funcs.theme-color('color-accent')};
+  --color-card: #{funcs.theme-color('color-card')};
+  --color-border: #{funcs.theme-color('color-border')};
+  --color-pricing-action: #{funcs.theme-color('color-pricing-action')};
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-family);
+  color: var(--color-text);
+  line-height: 1.8;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+button,
+.btn {
+  border-radius: 0 !important;
+}
+
+button:hover,
+.btn:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+  transition: 0.2s ease;
+}
+
+
